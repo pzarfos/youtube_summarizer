@@ -20,7 +20,7 @@ youtube_summarizer = "youtube_summarizer.youtube:youtube_summarizer"
 [dependency-groups]
 dev = [
     "pex==2.107.1",
-    "ruff==0.17.5",
+    "ruff==0.17.6",
 ]
 
 [tool.ruff]
