@@ -1795,12 +1795,12 @@ wheels = [
 
 [[package]]
 name = "pex"
-version = "2.107.6"
+version = "2.109.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/b0/77/4476cfc3c4a51c467755ffc761f7ba2e4fc408b01db38dd6798757cc58a9/pex-2.107.6.tar.gz", hash = "sha256:63b9b702747ded8ec77cf89dc7d5861192241c0bf03f8fc55f1fa7a8d0d3691f", size = 5591003, upload-time = "2026-12-09T21:58:34.457Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/ba/cf/44da9125b120cb3856980a26c55a4b05ec8cb562c46a65e9086d5f4a1b9c/pex-2.109.0.tar.gz", hash = "sha256:e7950086d8a9e63834027c56466fc01a326725650714dc3c7b549543920d56f1", size = 5591791, upload-time = "2026-12-15T15:51:29.186Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/45/1d/843d07a69b8a55cf1c312b5d78253b5d6ee9285fdf0794f67af3f1f2cc64/pex-2.107.6-py2.py35.py36.py37.py38.py39.py310.py311-none-any.whl", hash = "sha256:9e1a46dc159422727a975d2dc88764e81fa6e5b3daf670c1cd0ed240cad89462", size = 4276253, upload-time = "2026-12-09T21:58:30.895Z" },
-    { url = "https://files.pythonhosted.org/packages/43/21/400aba58f0a23ff8ba703ad197c2d00257d3c55704c65effa7bc0fd87bb1/pex-2.107.6-py3.py312-none-any.whl", hash = "sha256:3193c4a1eabc561547251adc4e3f4bf9e991c7110d605c3335dabc917a298a06", size = 2102118, upload-time = "2026-12-09T21:58:33.065Z" },
+    { url = "https://files.pythonhosted.org/packages/8e/9c/453ce9c4661e8eb8a6ffc633d16ad9aeced92a65a1189eefd4cbd1563f69/pex-2.109.0-py2.py35.py36.py37.py38.py39.py310.py311-none-any.whl", hash = "sha256:5273a88ec449f9d25c826a7a39827efe141f501cb3404af406fce288a48d88f7", size = 4276517, upload-time = "2026-12-15T15:51:25.603Z" },
+    { url = "https://files.pythonhosted.org/packages/2c/df/828057e46839a9315024ef1c11bbffe3cb8162bd79f0a7a99f9d6210b552/pex-2.109.0-py3.py312-none-any.whl", hash = "sha256:d4eb3b50561d2f84e5b2eb7d1b95d11a66af06db759f535ad996c6792474a7d2", size = 2102382, upload-time = "2026-12-15T15:51:27.688Z" },
 ]
 
 [[package]]
@@ -3255,7 +3255,7 @@ requires-dist = [
 
 [package.metadata.requires-dev]
 dev = [
-    { name = "pex", specifier = "==2.107.6" },
+    { name = "pex", specifier = "==2.109.0" },
     { name = "ruff", specifier = "==0.17.7" },
 ]
 
