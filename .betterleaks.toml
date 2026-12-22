@@ -1,0 +1,6 @@
+# Ignore specific files or directories before scanning for leaks
+prefilter = '''
+matchesAny(attributes["path"], [
+    `^./build/`,
+])
+'''
